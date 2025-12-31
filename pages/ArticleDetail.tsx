@@ -152,10 +152,6 @@ const ArticleDetail: React.FC<ArticleDetailProps> = ({ t }) => {
                       <span className="text-xs text-slate-400 font-bold">({poi.googleReviewCount})</span>
                     </div>
 
-                    <div className="flex items-center gap-1 border-l border-slate-200 pl-4">
-                      <span className="text-xs text-slate-400 font-bold">• Mentioned on</span>
-                      <button className="text-xs font-black text-blue-600 hover:underline">{poi.listCount} lists</button>
-                    </div>
                   </div>
 
                   {/* Row 2: Tag Badges */}

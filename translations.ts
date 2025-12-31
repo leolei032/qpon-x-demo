@@ -12,10 +12,10 @@ export const translations: Record<Language, TranslationStrings> = {
       noResults: "未找到相关地点"
     },
     categories: {
-      restaurant: "特色餐厅",
-      coffee: "精品咖啡",
-      entertainment: "热门娱乐",
-      leisure: "休闲时光"
+      restaurant: "美食餐厅",
+      coffee: "咖啡饮品",
+      entertainment: "丽人美容",
+      leisure: "休闲娱乐"
     },
     banners: {
       title: "官方文档与指南",
@@ -40,9 +40,9 @@ export const translations: Record<Language, TranslationStrings> = {
     },
     categories: {
       restaurant: "Restaurants",
-      coffee: "Coffee",
-      entertainment: "Entertainment",
-      leisure: "Leisure"
+      coffee: "Coffee & Drinks",
+      entertainment: "Beauty & Spa",
+      leisure: "Leisure & Fun"
     },
     banners: {
       title: "Official Guides & Files",
@@ -66,10 +66,10 @@ export const translations: Record<Language, TranslationStrings> = {
       noResults: "Tempat tidak ditemukan"
     },
     categories: {
-      restaurant: "Restoran",
-      coffee: "Kopi",
-      entertainment: "Hiburan",
-      leisure: "Santai"
+      restaurant: "Kuliner",
+      coffee: "Kopi & Minuman",
+      entertainment: "Kecantikan",
+      leisure: "Hiburan"
     },
     banners: {
       title: "Panduan & Dokumen Resmi",

@@ -15,15 +15,17 @@ interface HomeProps {
 const Home: React.FC<HomeProps> = ({ t, searchQuery }) => {
   return (
     <div className="space-y-12 animate-in fade-in duration-700">
-      {/* 1. Article Section (Discover Taste) - 移动到顶部 */}
+            {/* 1. Categories Grid (四个金刚位) */}
+      <section>
+        <CategoryGrid t={t} />
+      </section>
+            {/* 2. Article Section (Discover Taste) - 移动到顶部 */}
+
       <section className="mt-4">
         <ArticleSection t={t} />
       </section>
 
-      {/* 2. Categories Grid (四个金刚位) */}
-      <section>
-        <CategoryGrid t={t} />
-      </section>
+
       {/* 3. Curated Guides (精品指南) */}
       <section className="pb-8">
         <CuratedGuides t={t} />
